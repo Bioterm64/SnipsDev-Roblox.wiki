@@ -35,6 +35,7 @@ return {
 ```
 
 ## Basic Example
+- A basic example of snippets
 ``` lua
 return {
   ['Get the ReplicatedStorage'] = {
@@ -53,6 +54,7 @@ return {
 ```
 
 ## Example with services
+- This snippet provides all game services that can be accessed by the prefix `:<service>`
 ``` lua
 -- This is free and unencumbered software released into the public domain.
 -- Anyone is free to copy, modify, distribute, and perform the work, even for commercial purposes, without asking permission.
