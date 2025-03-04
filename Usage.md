@@ -1,4 +1,3 @@
-# Usage
 - To use this plugin, click on the `Manage Snippets` button in the plugins tab to open the editor.
 - Your snippet body **must** contain these following fields.
 ```lua
