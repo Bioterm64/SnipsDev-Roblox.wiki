@@ -15,10 +15,10 @@
 - `reload_snippets: "on_tab" | "on_save" | "default"` The behavior of reloading snippets.
   - `on_tab` Reloads snippets when switching to different editor tabs or on save.
   - `on_save` Reloads snippets on save.
-  - `default` Reloads snippets on save or manually enabling the plugin.
+  - `default` Reloads snippets on save or manually enabling the plugin. *(default)*
 
 ## Editor
 - `auto_save: "always" | "on_exit" | number`
   - `always` Saves your snippets on every change.
-  - `on_exit` Saves your snippets when exiting the editor.
+  - `on_exit` Saves your snippets when exiting the editor. *(default)*
   - `<number>` Saves your snippets at a specified interval (in minutes) and on exiting the editor.
