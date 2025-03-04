@@ -34,5 +34,5 @@ return {
 
 ### Additional Information
 * Visit Usage for documentation on all possible fields inside a snippet body.
+* Visit Settings for possible plugin settings.
 * Visit Examples for other examples you can do.
-* This wiki is licensed under the `Apache-2.0 license`
