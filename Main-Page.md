@@ -33,6 +33,6 @@ return {
 ```
 
 ### Additional Information
-* Visit Usage for documentation on all possible fields inside a snippet body.
-* Visit Settings for possible plugin settings.
-* Visit Examples for other examples you can do.
+* Visit [Usage](https://github.com/Bioterm64/SnipsDev-Roblox/wiki/Usage) for documentation on all possible fields inside a snippet body.
+* Visit [Settings](https://github.com/Bioterm64/SnipsDev-Roblox/wiki/Settings) for possible plugin settings.
+* Visit [Examples](https://github.com/Bioterm64/SnipsDev-Roblox/wiki/Examples) for other examples you can do.
