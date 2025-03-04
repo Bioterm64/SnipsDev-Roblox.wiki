@@ -5,7 +5,7 @@
 - `logging_level: number` The logging level of the plugin.
   - `0` No logging *(not recommended)*
   - `1` Log errors 
-  - `2` Log warnings *(recommended)*
+  - `2` Log warnings *(recommended) (default)*
   - `3` Log info
   - `4` Log verbose
 
