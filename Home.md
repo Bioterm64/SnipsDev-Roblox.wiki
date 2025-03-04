@@ -1,7 +1,7 @@
 # Snippets Dev (wiki)
 
 ### Summary
-- This plugin relies on loading a `ModuleScript`. So, any code can be executed inside this ModuleScript like dymanic services or a print("Hello World!")
+- This plugin relies on loading a `ModuleScript`. So, any code can be executed inside this ModuleScript like [dynamic services](https://github.com/Bioterm64/SnipsDev-Roblox/wiki/Examples#example-with-services) or a print("Hello World!")
 - This `ModuleScript` **must** return a table containing all snippets.
 - All snippets **must** contain these fields, all other fields are *optional*.
 
