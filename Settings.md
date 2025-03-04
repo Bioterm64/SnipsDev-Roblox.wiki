@@ -3,6 +3,7 @@
 # Options
 ## Autocomplete
 - `case_sensitive: boolean` (default: false) The prefix should be case sensitive. Useful for prefixes with the same name but difference capitalization.
+- `always_on_top: boolean` (default: true) The snippet suggestion is always shown on top on other suggestions.
 
 An example usecase is seperating `constants` from others:
 ``` lua
