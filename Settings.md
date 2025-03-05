@@ -8,7 +8,6 @@
   - `2` Log warnings *(recommended) (default)*
   - `3` Log info
   - `4` Log verbose
-- `error_logging_level: number` The level of the error when calling `error()`. Read [here](https://create.roblox.com/docs/reference/engine/globals/LuaGlobals#error) for more information.
 
 ## Autocomplete
 - `case_sensitive: boolean` (default: false) The prefix should be case sensitive. Useful for prefixes with the same name but difference capitalization.
