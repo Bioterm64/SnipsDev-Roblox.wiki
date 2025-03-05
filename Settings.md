@@ -3,7 +3,7 @@
 # Options
 ## General
 - `logging_level: number` The logging level of the plugin.
-  - `0` No logging *(not recommended)*
+  - `0` No logging *(NOT recommended)*
   - `1` Log errors 
   - `2` Log warnings *(recommended) (default)*
   - `3` Log info
@@ -22,3 +22,7 @@
   - `always` Saves your snippets on every change.
   - `on_exit` Saves your snippets when exiting the editor. *(default)*
   - `<number>` Saves your snippets at a specified interval (in minutes) and on exiting the editor.
+- `backup_history: number` *(default: 10)* The lenght of history to store. 
+  - `-1` for no limit. 
+  - `0` for no history *(NOT recommended)*
+> Due to often errors that can occur when saving your snippets, this was introduced in v1.1.
