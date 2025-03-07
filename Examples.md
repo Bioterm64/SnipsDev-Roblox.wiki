@@ -10,7 +10,7 @@ return {
     -- Autocomplete Options
     case_sensitive = false,
     always_on_top = true,
-    reload_snippets = "default",
+    reload_snippets = "on_save",
 
     -- Editor Options
     auto_save = "on_exit",
