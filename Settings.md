@@ -16,6 +16,7 @@
   - `always` Reloads snippets on every keyboard input when editing a script. *(not recommended especially when you have heavy code)*
   - `on_save` Reloads snippets when saving your snippets. *(default)*
   - `<number>` Reloads snippets on a specified interval (in seconds) and when saving your snippets.
+- `always_on_top: boolean` *(default: true)* Makes the snippet show on top and selected.
 
 ## Editor
 - `auto_save: "always" | "on_exit" | number`
