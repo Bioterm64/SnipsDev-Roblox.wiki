@@ -26,3 +26,5 @@
   - `-1` for no limit. 
   - `0` for no history *(NOT recommended)*
 > Due to often errors that can occur when saving your snippets, this was introduced in v1.1.
+- `timestamp_format: string` The format string for displaying the time in your history. Read [here](https://create.roblox.com/docs/reference/engine/datatypes/DateTime) for more information. *(default: "YYYY-MM-DD HH:mm:ss.SSS")*
+- `timestamp_locale: string` The locale time format for the `timestamp_format`. Read [here](https://create.roblox.com/docs/reference/engine/datatypes/DateTime) for more information. *(default: "en-us")*
