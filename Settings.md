@@ -1,4 +1,5 @@
 - You can customize the behavior of this plugin by adding an entry `_#settings` to your snippets table.
+> Note: You need to enable snippets for those settings to apply.
 
 # Options
 ## General
