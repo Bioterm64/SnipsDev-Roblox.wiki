@@ -14,6 +14,9 @@ return {
 
     -- Editor Options
     auto_save = "on_exit",
+    backup_history = 10,
+    timestamp_format = "YYYY-MM-DD HH:mm:ss.SSS",
+    timestamp_locale = "en-us",
   },
   ["Item 1"] = {
     prefix = "my_prefix",
