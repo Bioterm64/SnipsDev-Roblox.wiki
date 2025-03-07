@@ -12,19 +12,19 @@
 ## Autocomplete
 - `case_sensitive: boolean` (default: false) The prefix should be case sensitive. Useful for prefixes with the same name but difference capitalization.
 - `always_on_top: boolean` (default: true) The snippet suggestion is always shown on top on other suggestions.
-- `reload_snippets: "on_tab" | "on_save" | "default"` The behavior of reloading snippets.
-  - `on_tab` Reloads snippets when switching to different editor tabs or on save.
-  - `on_save` Reloads snippets on save.
-  - `default` Reloads snippets on save or manually enabling the plugin. *(default)*
+- `reload_snippets: "always" | "on_save" | number` The behavior of reloading snippets.
+  - `always` Reloads snippets on every keyboard input when editing a script. *(not recommended especially when you have heavy code)*
+  - `on_save` Reloads snippets when saving your snippets. *(default)*
+  - `<number>` Reloads snippets on a specified interval (in seconds) and when saving your snippets.
 
 ## Editor
 - `auto_save: "always" | "on_exit" | number`
   - `always` Saves your snippets on every change.
-  - `on_exit` Saves your snippets when exiting the editor. *(default)*
-  - `<number>` Saves your snippets at a specified interval (in minutes) and on exiting the editor.
+  - `on_exit` Saves your snippets when closing the editor. *(default)*
+  - `<number>` Saves your snippets at a specified interval (in seconds) and when closing the editor.
 - `backup_history: number` *(default: 10)* The lenght of history to store. 
   - `-1` for no limit. 
   - `0` for no history *(NOT recommended)*
-> Due to often errors that can occur when saving your snippets, this was introduced in v1.1.
+> Due to frequent errors that can occur when saving your snippets, this was introduced in v1.1.
 - `timestamp_format: string` The format string for displaying the time in your history. Read [here](https://create.roblox.com/docs/reference/engine/datatypes/DateTime) for more information. *(default: "YYYY-MM-DD HH:mm:ss.SSS")*
 - `timestamp_locale: string` The locale time format for the `timestamp_format`. Read [here](https://create.roblox.com/docs/reference/engine/datatypes/DateTime) for more information. *(default: "en-us")*
